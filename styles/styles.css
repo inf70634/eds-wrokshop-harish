@@ -81,7 +81,13 @@ body {
 }
 
 body.appear {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
 }
 
 header {
@@ -322,4 +328,13 @@ main .section.highlight {
   background-color: var(--light-color);
   margin: 0;
   padding: 40px 0;
+}
+
+/* Workshop 1 only */
+body.workshop-1 {
+  background-color: grey;
+}
+
+body.workshop-1 h1 {
+  color: red;
 }

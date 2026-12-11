@@ -1,0 +1,27 @@
+/* Workshop 2 Banner */
+
+body.workshop-2-assignment-4 .banner {
+    background-color: #06c;
+    color: white;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+body.workshop-2-assignment-4 .banner h2,
+body.workshop-2-assignment-4 .banner p {
+    color: white;
+}
+
+body.workshop-2-assignment-4 .banner img {
+    max-width: 100%;
+    height: auto;
+}
+
+body.workshop-2-assignment-4 .banner .banner-cta {
+    display: inline-block;
+    background: white;
+    color: #06c;
+    padding: 12px 24px;
+    border-radius: 4px;
+    text-decoration: none;
+}

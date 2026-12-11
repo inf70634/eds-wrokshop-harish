@@ -330,11 +330,18 @@ main .section.highlight {
   padding: 40px 0;
 }
 
-/* Workshop 1 only */
-body.workshop-1 {
+/* Workshop 1 - Assignment 2 only */
+body.workshop-1-assignment-2 {
   background-color: grey;
 }
 
-body.workshop-1 h1 {
+body.workshop-1-assignment-2 h3 {
   color: red;
+}
+
+/* Workshop 2 - Assignment 5 */
+
+body.workshop-2-assignment-5 .section.light-grey {
+  background-color: #f2f2f2;
+  padding: 40px 24px;
 }

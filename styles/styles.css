@@ -333,6 +333,10 @@ main .section.highlight {
   padding: 40px 0;
 }
 
+.workshop-home main {
+  margin: 40px 0; 
+}
+
 /* Workshop 1 - Assignment 2 only */
 body.workshop-1-assignment-2 {
   background-color: grey;

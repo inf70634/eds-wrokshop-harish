@@ -38,6 +38,9 @@
 
   /* nav height */
   --nav-height: 64px;
+
+  /* border color */
+  --border-color: #dadada;
 }
 
 /* fallback fonts */

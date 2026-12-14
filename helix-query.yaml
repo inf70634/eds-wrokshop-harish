@@ -1,0 +1,21 @@
+version: 1
+
+indices:
+  default:
+    include:
+      - "/**"
+    exclude: []
+    target: /query-index
+    properties:
+      title:
+        select: head > meta[name="title"]
+        value: attribute(el, 'content')
+      description:
+        select: head > meta[name="description"]
+        value: attribute(el, 'content')
+      image:
+        select: head > meta[name="image"]
+        value: attribute(el, 'content')
+      path:
+        select: none
+        value: path

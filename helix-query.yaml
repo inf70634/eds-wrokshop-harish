@@ -8,8 +8,8 @@ indices:
     target: /query-index
     properties:
       title:
-        select: head > meta[name="title"]
-        value: attribute(el, 'content')
+        select: head > title
+        value: text(el)
       description:
         select: head > meta[name="description"]
         value: attribute(el, 'content')

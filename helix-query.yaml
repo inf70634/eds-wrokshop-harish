@@ -8,13 +8,13 @@ indices:
     target: /query-index
     properties:
       title:
-        select: head > meta[name="title"]
+        select: head > meta[name="og:title"]
         value: attribute(el, 'content')
       description:
-        select: head > meta[name="description"]
+        select: head > meta[name="og:description"]
         value: attribute(el, 'content')
       image:
-        select: head > meta[name="image"]
+        select: head > meta[name="og:image"]
         value: attribute(el, 'content')
       path:
         select: none

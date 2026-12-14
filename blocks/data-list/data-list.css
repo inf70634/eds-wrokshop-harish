@@ -30,3 +30,35 @@
     padding: 2px 8px;
     border-radius: 4px;
 }
+
+.data-list .pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.data-list .pagination button {
+    padding: 0.5rem 1.25rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.data-list .pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.data-list .pagination button:hover:not(:disabled) {
+    background: #333;
+    color: #fff;
+}
+
+.data-list .pagination span {
+    font-size: 0.9rem;
+    color: #666;
+}

@@ -187,7 +187,7 @@ main:has(h1#workshop-3) .carousel .carousel-slide .carousel-slide-content {
 
 main:has(h1#workshop-3) .carousel .carousel-slide-content h3 {
     margin-top: 0;
-    font-size: clamp(28px, 4vw, 42px);
+    font-size: var(--heading-font-size-l);
 }
 
 main:has(h1#workshop-3) .carousel .carousel-slide-indicators {
